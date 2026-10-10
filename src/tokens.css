@@ -1,0 +1,162 @@
+/* @ralvarezdev/tokens — neutral, domain-agnostic design tokens.
+ *
+ * One concern per value: every semantic role gets its own variable even when
+ * two roles share a value today, so roles can be differentiated later without
+ * touching a component. Alias, never collapse.
+ *
+ * App-specific roles (brand marks, finance/money semantics) are NOT here; a
+ * consuming app layers them on top. Consumed two ways:
+ *   - CSS: imported by the app's global stylesheet so these become the `@theme`
+ *     namespaces (bg-*, text-*, border-*, rounded-*).
+ *   - TS: the typed mirror in ./tokens.ts, so charts/JS and CSS cannot drift.
+ */
+
+@theme static {
+  /* Reference width for layouts that put a rail beside content; `wide:`. */
+  --breakpoint-wide: 90rem;
+
+  /* Surfaces — a neutral ladder: cards read as surfaces without leaning on
+     borders. */
+  --color-bg: #0b0c0d;
+  --color-surface: #101112; /* chrome: sidebar, top bar */
+  --color-card: #141516;
+  --color-elevated: #1a1b1d; /* hover, sub-rows, fields */
+  --color-border: #232527; /* hairline: dividers, card edges, table rows */
+  --color-card-border: #232527;
+  --color-border-strong: #5c6065; /* >=3:1 control boundary (WCAG 1.4.11) */
+  --color-control-border: var(--color-border-strong);
+  --color-field: var(--color-elevated);
+
+  /* Text — three tiers, all AA on every surface above. */
+  --color-text: #d6d8da;
+  --color-muted: #9a9ea3;
+  --color-faint: #7d8187;
+
+  /* Accent — meaning-only (primary action, selected, links, focus).
+     `-text` is the lighter tone used when accent is set as text on dark. */
+  --color-accent: #0090ab;
+  --color-accent-text: #27b5d0;
+  --color-accent-tint: rgba(0, 144, 171, 0.16);
+
+  /* Status — self-contained semantic roles (apps map their domain onto them). */
+  --color-danger: #e8433a;
+  --color-success: #1f9e5c;
+  --color-warning: #b8860f;
+
+  --color-overlay: rgba(0, 0, 0, 0.7);
+
+  /* Heatmap ramp — single-hue sequential for magnitude. */
+  --heat-0: #17191b;
+  --heat-1: #0d3b46;
+  --heat-2: #00596b;
+  --heat-3: #0090ab;
+  --heat-4: #6fdcf0;
+
+  /* Typography — monospace is the only family. */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-values: var(--font-mono);
+  --text-3xs: 0.5625rem; /* 9px — caps labels */
+  --text-2xs: 0.625rem; /* 10px — secondary */
+  --text-body: 0.75rem; /* 12px */
+  --text-caps: 0.5625rem; /* 9px — alias of 3xs, named for the role */
+  --text-kpi: 1.125rem; /* 18px — KPI value */
+  --tracking-label: 0.02em;
+  --tracking-caps: 0.12em; /* caps labels */
+
+  /* Radius: card 6 / control 4 / chip 3. --radius-lg tracks the card. */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 6px;
+  --radius-card: 6px;
+  --radius-control: 4px;
+  --radius-chip: 3px;
+  --radius-badge: 8px;
+  --chip-h: 1.0625rem; /* 17px — status chip / tag height */
+  --footer-stats-h: 2.75rem; /* 44px — card footer, four stats */
+  --footer-summary-h: 2.25rem; /* 36px — card footer, summary row */
+  --footer-pager-h: 2rem; /* 32px — card footer, pager */
+
+  /* Layout. */
+  --layout-kpi: 76px;
+  --layout-row1: 300px;
+  --rail: 300px;
+  --rail-sm: 16.25rem; /* 260px — rail under 1280 */
+  --sidebar-w: 12.5rem; /* 200px */
+  --sidebar-rail-w: 3.25rem; /* 52px collapsed */
+  --mobile-nav-h: 3.5rem; /* 56px bottom bar */
+  --gap-card: 10px;
+  --chart-min-h: 26.25rem; /* 420px — chart card floor */
+  --chart-min-h-tall: 30rem; /* 480px */
+  --chart-plot-min: 10rem; /* 160px — chart plot floor */
+  --chart-plot-max: 11.875rem; /* 190px */
+  --chart-axis-h: 1rem; /* 16px — axis labels row */
+  --row-h-expanded: 1.75rem; /* 28px — expanded sub-row */
+  --spark-w: 3.5rem; /* 56px — KPI sparkline */
+  --spark-h: 1.375rem; /* 22px */
+  --ribbon-block: 0.625rem; /* 10px — installment block */
+  --ribbon-gap: 0.125rem; /* 2px */
+  --ribbon-radius: 1px;
+
+  /* Stacking scale. */
+  --z-sticky: 10;
+  --z-overlay: 40;
+  --z-modal: 50;
+  --z-dropdown: 60;
+  --z-toast: 70;
+
+  /* Motion (100–250ms ease-out). */
+  --duration-fast: 100ms;
+  --duration-base: 150ms;
+  --duration-slow: 250ms;
+  --duration-pulse: 1.5s; /* skeleton pulse */
+  --duration-spin: 700ms; /* spinner rotation */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Native chrome follows color-scheme; accent-color tints form controls.
+   Shadows live as plain custom properties (not @theme): Tailwind inlines a
+   theme shadow's value, so a light override never reached `shadow-card`. */
+:root {
+  color-scheme: dark;
+  accent-color: var(--color-accent);
+
+  --shadow-glow: 0 0 20px color-mix(in srgb, var(--color-accent) 25%, transparent);
+  --shadow-inset-glow: inset 0 0 20px color-mix(in srgb, var(--color-accent) 8%, transparent);
+  --shadow-panel: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* Light theme. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #f1f2f3;
+  --color-surface: #e8e9ea;
+  --color-card: #ffffff;
+  --color-elevated: #f6f7f8;
+  --color-field: #ffffff;
+  --color-border: #d9dbdd;
+  --color-card-border: #d9dbdd;
+  --color-border-strong: #7a7e83;
+  --color-text: #1b1d1f;
+  --color-muted: #4f5358;
+  --color-faint: #5d6166;
+  --color-accent: #007085;
+  --color-accent-text: #005566;
+  --color-accent-tint: rgba(0, 112, 133, 0.12);
+  --color-danger: #ba362e;
+  --color-success: #177544;
+  --color-warning: #84600b;
+  --color-overlay: rgba(27, 29, 31, 0.45);
+
+  --heat-0: #eef1f2;
+  --heat-1: #cfe6ea;
+  --heat-2: #9fd3dc;
+  --heat-3: #4fb6c8;
+  --heat-4: #007085;
+
+  --shadow-glow: 0 0 16px color-mix(in srgb, var(--color-accent) 18%, transparent);
+  --shadow-inset-glow: inset 0 0 20px color-mix(in srgb, var(--color-accent) 6%, transparent);
+  --shadow-panel: 0 4px 16px rgba(27, 29, 31, 0.14);
+  --shadow-card: 0 1px 1px rgba(27, 29, 31, 0.04);
+}

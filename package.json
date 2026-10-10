@@ -1,0 +1,29 @@
+{
+  "name": "@ralvarezdev/tokens",
+  "version": "0.1.0",
+  "description": "Neutral, framework-agnostic design tokens: CSS variables plus a typed TS mirror.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": ["./src/tokens.css"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./tokens.css": "./src/tokens.css"
+  },
+  "files": ["dist", "src/tokens.css"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  }
+}
