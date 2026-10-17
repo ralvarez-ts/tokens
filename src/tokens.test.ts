@@ -53,4 +53,32 @@ describe('tokens', () => {
       }
     }
   })
+
+  // A filled button's hover mixes 12% of the page text colour into its fill (see ui-core's
+  // Button). The label must stay readable on it.
+  it('keeps the filled button label above 4.5:1 on hover, in both themes', () => {
+    const rgb = (hex: string) => [1, 3, 5].map((i) => Number.parseInt(hex.slice(i, i + 2), 16))
+    const lum = (rgbv: number[]) => {
+      const [r, g, b] = rgbv.map((v) => {
+        const c = v / 255
+
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4
+      }) as [number, number, number]
+
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b
+    }
+    const ratio = (a: number[], b: number[]) => {
+      const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x) as [number, number]
+
+      return (hi + 0.05) / (lo + 0.05)
+    }
+
+    for (const mode of ['dark', 'light'] as const) {
+      const c = colorsFor(mode)
+      for (const fill of ['accent', 'danger'] as const) {
+        const hover = rgb(c[fill]).map((v, i) => v * 0.88 + (rgb(c.text)[i] ?? 0) * 0.12)
+        expect(ratio(rgb(c.bg), hover), `${mode} ${fill} hover`).toBeGreaterThanOrEqual(4.5)
+      }
+    }
+  })
 })
