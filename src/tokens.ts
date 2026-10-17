@@ -45,7 +45,7 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     accentText: '#27b5d0',
     accentTint: 'rgba(0, 144, 171, 0.16)',
     overlay: 'rgba(0, 0, 0, 0.7)',
-    danger: '#e8433a',
+    danger: '#f04b42',
     success: '#1f9e5c',
     warning: '#b8860f',
   },
@@ -65,9 +65,9 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     accentText: '#005566',
     accentTint: 'rgba(0, 112, 133, 0.12)',
     overlay: 'rgba(27, 29, 31, 0.45)',
-    danger: '#ba362e',
-    success: '#177544',
-    warning: '#84600b',
+    danger: '#ae322b',
+    success: '#166e40',
+    warning: '#7c5a0b',
   },
 }
 

@@ -19,4 +19,38 @@ describe('tokens', () => {
     expect(colorsFor('light')).toBe(colors.light)
     expect(heatFor('dark')).toHaveLength(5)
   })
+
+  // The tone badges draw their text in the tone colour over a 10% tint of itself on
+  // whatever surface they sit on. Keep that readable (WCAG 1.4.3) on every surface.
+  it('keeps tone text above 4.5:1 on its own tint, on every surface, in both themes', () => {
+    const rgb = (hex: string) => [1, 3, 5].map((i) => Number.parseInt(hex.slice(i, i + 2), 16))
+    const lum = (hex: string) => {
+      const [r, g, b] = rgb(hex).map((v) => {
+        const c = v / 255
+
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4
+      }) as [number, number, number]
+
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b
+    }
+    const ratio = (a: string, b: string) => {
+      const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x) as [number, number]
+
+      return (hi + 0.05) / (lo + 0.05)
+    }
+    const tint = (tone: string, surface: string) => {
+      const mixed = rgb(tone).map((v, i) => Math.round(v * 0.1 + (rgb(surface)[i] ?? 0) * 0.9))
+
+      return `#${mixed.map((v) => v.toString(16).padStart(2, '0')).join('')}`
+    }
+
+    for (const mode of ['dark', 'light'] as const) {
+      const c = colorsFor(mode)
+      for (const tone of ['success', 'warning', 'danger'] as const) {
+        for (const surface of [c.bg, c.surface, c.card]) {
+          expect(ratio(c[tone], tint(c[tone], surface)), `${mode} ${tone} on ${surface}`).toBeGreaterThanOrEqual(4.5)
+        }
+      }
+    }
+  })
 })

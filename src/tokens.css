@@ -39,7 +39,7 @@
   --color-accent-tint: rgba(0, 144, 171, 0.16);
 
   /* Status — self-contained semantic roles (apps map their domain onto them). */
-  --color-danger: #e8433a;
+  --color-danger: #f04b42;
   --color-success: #1f9e5c;
   --color-warning: #b8860f;
 
@@ -144,9 +144,9 @@
   --color-accent: #007085;
   --color-accent-text: #005566;
   --color-accent-tint: rgba(0, 112, 133, 0.12);
-  --color-danger: #ba362e;
-  --color-success: #177544;
-  --color-warning: #84600b;
+  --color-danger: #ae322b;
+  --color-success: #166e40;
+  --color-warning: #7c5a0b;
   --color-overlay: rgba(27, 29, 31, 0.45);
 
   --heat-0: #eef1f2;
