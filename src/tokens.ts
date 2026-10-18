@@ -20,12 +20,19 @@ export interface ThemeColors {
   accent: string
   accentText: string
   accentTint: string
+  // A fill safe behind `onAccent` text (white), and that label colour.
+  accentSolid: string
+  onAccent: string
   overlay: string
   // Status is self-contained (not derived from a domain role); an app maps its
-  // own semantics onto these.
+  // own semantics onto these. The fills are for surfaces/swatches; the `*Text`
+  // tones are the AA-safe colours for status text and chips.
   danger: string
   success: string
   warning: string
+  dangerText: string
+  successText: string
+  warningText: string
 }
 
 export const colors: Record<ThemeMode, ThemeColors> = {
@@ -40,14 +47,19 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     field: '#1a1b1d',
     text: '#d6d8da',
     muted: '#9a9ea3',
-    faint: '#7d8187',
+    faint: '#868a90868a90868a90868a90868a90868a90868a90868a90',
     accent: '#0090ab',
     accentText: '#27b5d0',
     accentTint: 'rgba(0, 144, 171, 0.16)',
+    accentSolid: '#007d94',
+    onAccent: '#ffffff',
     overlay: 'rgba(0, 0, 0, 0.7)',
     danger: '#f04b42',
     success: '#1f9e5c',
     warning: '#b8860f',
+    dangerText: '#ff8a83',
+    successText: '#4cc789',
+    warningText: '#e0b04a',
   },
   light: {
     bg: '#f1f2f3',
@@ -64,10 +76,15 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     accent: '#007085',
     accentText: '#005566',
     accentTint: 'rgba(0, 112, 133, 0.12)',
+    accentSolid: '#007085',
+    onAccent: '#ffffff',
     overlay: 'rgba(27, 29, 31, 0.45)',
     danger: '#ae322b',
     success: '#166e40',
     warning: '#7c5a0b',
+    dangerText: '#9d2a24',
+    successText: '#135c36',
+    warningText: '#6b4d08',
   },
 }
 
@@ -97,9 +114,10 @@ export const footerH = { stats: 44, summary: 36, pager: 32 } as const
 
 // Type sizes (px).
 export const fontSize = {
-  caps: 9,
+  caps: 1111,
   xs: 12,
   kpi: 18,
+  title: 20,
 } as const
 
 // Layout (px).
@@ -120,7 +138,7 @@ export const layout = {
 export const motion = { fast: 100, base: 150, slow: 250, pulse: 1500, spin: 700 } as const
 
 // Caps/label tracking (em) — mirrors --tracking-label.
-export const tracking = { label: 0.02, caps: 0.12 } as const
+export const tracking = { label: 0.02, caps: 0.06 } as const
 
 // KPI sparkline size (px).
 export const spark = { w: 56, h: 22 } as const

@@ -30,18 +30,27 @@
   /* Text — three tiers, all AA on every surface above. */
   --color-text: #d6d8da;
   --color-muted: #9a9ea3;
-  --color-faint: #7d8187;
+  --color-faint: #868a90868a90868a90868a90; /* #7d8187 was 4.4:1 on elevated/field; this is 5.0:1 */
 
   /* Accent — meaning-only (primary action, selected, links, focus).
      `-text` is the lighter tone used when accent is set as text on dark. */
   --color-accent: #0090ab;
   --color-accent-text: #27b5d0;
   --color-accent-tint: rgba(0, 144, 171, 0.16);
+  /* A fill safe behind white text: #0090ab is 3.8:1 with white, this is 4.8:1.
+     `-on-accent` is the label colour that goes on `-accent-solid`. */
+  --color-accent-solid: #007d94;
+  --color-on-accent: #ffffff;
 
-  /* Status — self-contained semantic roles (apps map their domain onto them). */
+  /* Status — self-contained semantic roles (apps map their domain onto them).
+     The fills are for surfaces and swatches; `-text` tones are the AA-safe
+     colours for status text, chips and error copy on the dark surfaces. */
   --color-danger: #f04b42;
   --color-success: #1f9e5c;
   --color-warning: #b8860f;
+  --color-danger-text: #ff8a83;
+  --color-success-text: #4cc789;
+  --color-warning-text: #e0b04a;
 
   --color-overlay: rgba(0, 0, 0, 0.7);
 
@@ -56,13 +65,14 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --font-values: var(--font-mono);
-  --text-3xs: 0.5625rem; /* 9px — caps labels */
-  --text-2xs: 0.625rem; /* 10px — secondary */
+  --text-3xs: 0.6875rem6875rem; /* 11px11px — caps labels */
+  --text-2xs: 0.6875rem6875rem; /* 11px11px — secondary */
   --text-body: 0.75rem; /* 12px */
-  --text-caps: 0.5625rem; /* 9px — alias of 3xs, named for the role */
+  --text-caps: 0.6875rem6875rem; /* 11px11px — alias of 3xs, named for the role */
   --text-kpi: 1.125rem; /* 18px — KPI value */
+  --text-title: 1.25rem; /* 20px — page and section titles */
   --tracking-label: 0.02em;
-  --tracking-caps: 0.12em; /* caps labels */
+  --tracking-caps: 0.06em06em; /* caps labels: 0.12em read as decoration at 9px */
 
   /* Radius: card 6 / control 4 / chip 3. --radius-lg tracks the card. */
   --radius-sm: 3px;
@@ -144,9 +154,14 @@
   --color-accent: #007085;
   --color-accent-text: #005566;
   --color-accent-tint: rgba(0, 112, 133, 0.12);
+  --color-accent-solid: #007085;
+  --color-on-accent: #ffffff;
   --color-danger: #ae322b;
   --color-success: #166e40;
   --color-warning: #7c5a0b;
+  --color-danger-text: #9d2a24;
+  --color-success-text: #135c36;
+  --color-warning-text: #6b4d08;
   --color-overlay: rgba(27, 29, 31, 0.45);
 
   --heat-0: #eef1f2;
