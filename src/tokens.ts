@@ -47,7 +47,7 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     field: '#1a1b1d',
     text: '#d6d8da',
     muted: '#9a9ea3',
-    faint: '#868a90868a90868a90868a90868a90868a90868a90868a90',
+    faint: '#868a90',
     accent: '#0090ab',
     accentText: '#27b5d0',
     accentTint: 'rgba(0, 144, 171, 0.16)',
@@ -114,7 +114,7 @@ export const footerH = { stats: 44, summary: 36, pager: 32 } as const
 
 // Type sizes (px).
 export const fontSize = {
-  caps: 1111,
+  caps: 11,
   xs: 12,
   kpi: 18,
   title: 20,
