@@ -1,0 +1,67 @@
+/* @ralvarezdev/tokens — the "calm" layer: an opt-in look for apps that want rounder surfaces, larger text and
+ * figures in the sans face. It sets the same custom properties tokens.css does and adds none.
+ *
+ * Opt in by importing this file after tokens.css and setting `data-style="calm"` on <html>, next to
+ * `data-theme`. An app that does neither is untouched.
+ *
+ * Kept: --color-border-strong (the control boundary stays >= 3:1), every status tone and the accent fill.
+ * Shadows are plain custom properties here too (Tailwind inlines a theme shadow's value).
+ * The typed mirror is calm.ts; calm.test.ts keeps the two in step.
+ */
+
+:root[data-style="calm"] {
+  /* Radius: card 16 / control 10 / small 8. Chips become pills. */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --radius-chip: 999px;
+  --chip-h: 1.375rem; /* 22px */
+
+  /* Type: figures in the sans face (tabular digits are the app's to turn on), nothing under 12px. */
+  --font-values: var(--font-sans);
+  --text-3xs: 0.75rem; /* 12px */
+  --text-2xs: 0.75rem; /* 12px */
+  --text-caps: 0.75rem; /* 12px */
+  --text-body: 0.9375rem; /* 15px */
+  --text-kpi: 1.375rem; /* 22px */
+
+  --gap-card: 12px;
+}
+
+:root[data-style="calm"]:not([data-theme="light"]) {
+  --color-bg: #0c0e11;
+  --color-surface: #12151a;
+  --color-card: #171b21;
+  --color-elevated: #1e232a;
+  --color-field: var(--color-elevated);
+  --color-border: #282c32;
+  --color-card-border: #282c32;
+  --color-text: #eceef1;
+  --color-muted: #a0a7b1;
+  --color-faint: #929aa5;
+  --color-accent-text: #2bbbd6;
+  --color-accent-tint: rgba(43, 187, 214, 0.14);
+  --color-accent-solid: #077a91;
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+}
+
+:root[data-style="calm"][data-theme="light"] {
+  --color-bg: #f4f5f7;
+  --color-surface: #eceef1;
+  --color-card: #ffffff;
+  --color-elevated: #f4f5f7;
+  --color-field: #ffffff;
+  --color-border: #e3e6ea;
+  --color-card-border: #e3e6ea;
+  --color-text: #14171a;
+  --color-muted: #565d66;
+  --color-faint: #5a616b;
+  --color-accent-text: #00677d;
+  --color-accent-tint: rgba(0, 117, 140, 0.1);
+  --color-accent-solid: #00758c;
+
+  --shadow-card: 0 1px 2px rgba(20, 23, 26, 0.05), 0 6px 18px -10px rgba(20, 23, 26, 0.16);
+}

@@ -5,7 +5,8 @@
   "license": "UNLICENSED",
   "type": "module",
   "sideEffects": [
-    "./src/tokens.css"
+    "./src/tokens.css",
+    "./src/calm.css"
   ],
   "repository": "github:ralvarezdev/tokens",
   "exports": {
@@ -13,11 +14,13 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./tokens.css": "./src/tokens.css"
+    "./tokens.css": "./src/tokens.css",
+    "./calm.css": "./src/calm.css"
   },
   "files": [
     "dist",
-    "src/tokens.css"
+    "src/tokens.css",
+    "src/calm.css"
   ],
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.json --emitDeclarationOnly && node scripts/build.mjs",
