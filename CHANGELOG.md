@@ -6,6 +6,8 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.15] - 2026-10-20
+
 ### Added
 
 - Add the calm layer, an opt-in look over the base tokens
@@ -37,8 +39,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
 - `colors`: Clear 4.5:1 for tone text on its own tint in both themes
 - Bundle the ESM entry so Node/ESM consumers resolve it
 
-[Unreleased]: https://github.com/ralvarezdev/tokens/compare/v0.1.14...HEAD
+[Unreleased]: https://github.com/ralvarezdev/tokens/compare/v0.1.15...HEAD
 [0.1.3]: https://github.com/ralvarezdev/tokens/releases/tag/v0.1.3
 [0.1.12]: https://github.com/ralvarezdev/tokens/compare/v0.1.3...v0.1.12
 [0.1.13]: https://github.com/ralvarezdev/tokens/compare/v0.1.12...v0.1.13
 [0.1.14]: https://github.com/ralvarezdev/tokens/compare/v0.1.13...v0.1.14
+[0.1.15]: https://github.com/ralvarezdev/tokens/compare/v0.1.14...v0.1.15
