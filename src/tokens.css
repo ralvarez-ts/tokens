@@ -71,6 +71,7 @@
   --text-caps: 0.6875rem; /* 11px — alias of 3xs, named for the role */
   --text-kpi: 1.125rem; /* 18px — KPI value */
   --text-title: 1.25rem; /* 20px — page and section titles */
+  --text-hero: 2.375rem; /* 38px — a screen's lead figure */
   --tracking-label: 0.02em;
   --tracking-caps: 0.06em; /* caps labels: 0.12em read as decoration at 9px */
 

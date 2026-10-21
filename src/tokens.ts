@@ -118,6 +118,7 @@ export const fontSize = {
   xs: 12,
   kpi: 18,
   title: 20,
+  hero: 38,
 } as const
 
 // Layout (px).

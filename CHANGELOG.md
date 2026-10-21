@@ -6,6 +6,12 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.16] - 2026-10-20
+
+### Added
+
+- `--text-hero` (38px): the lead figure a screen's first card shares
+
 ## [0.1.15] - 2026-10-20
 
 ### Added

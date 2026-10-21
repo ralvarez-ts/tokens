@@ -166,6 +166,7 @@ describe('tokens', () => {
   // Nothing below 11px, and caps tracking stays legible.
   it('keeps the smallest type size at 11px and caps tracking at or under 0.07em', () => {
     expect(fontSize.caps).toBe(11)
+    expect(fontSize.hero).toBe(38)
     expect(tracking.caps).toBe(0.06)
   })
   // The CSS is what the browser reads, so guard its syntax too: 0.1.13 shipped

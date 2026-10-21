@@ -1,6 +1,6 @@
 {
   "name": "@ralvarezdev/tokens",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "description": "Neutral, framework-agnostic design tokens: CSS variables plus a typed TS mirror.",
   "license": "UNLICENSED",
   "type": "module",
