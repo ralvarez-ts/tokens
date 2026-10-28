@@ -6,3 +6,6 @@ dist/
 # Local secrets — never commit (token for publishing/pulling the package)
 .github_token
 .env
+
+# rsk installs skills per machine; .rsk/ records what to install
+.claude/

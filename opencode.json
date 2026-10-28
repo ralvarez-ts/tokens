@@ -1,0 +1,15 @@
+{
+  "instructions": [
+    ".claude/skills/rsk-guide/SKILL.md"
+  ],
+  "mcp": {
+    "rsk": {
+      "command": [
+        "rsk",
+        "mcp"
+      ],
+      "enabled": true,
+      "type": "local"
+    }
+  }
+}

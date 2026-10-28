@@ -1,0 +1,7 @@
+version = 1
+
+[[skills]]
+  name = "rsk-guide"
+  version = "0.4.0"
+  source = "registry"
+  path = "/home/ralvarezdev/.config/rsk/cache/registry/rsk-guide/0.4.0"
