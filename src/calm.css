@@ -1,4 +1,4 @@
-/* @ralvarezdev/tokens — the "calm" layer: an opt-in look for apps that want rounder surfaces, larger text and
+/* @ralvarez-ts/tokens — the "calm" layer: an opt-in look for apps that want rounder surfaces, larger text and
  * figures in the sans face. It sets the same custom properties tokens.css does and adds none.
  *
  * Opt in by importing this file after tokens.css and setting `data-style="calm"` on <html>, next to

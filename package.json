@@ -1,5 +1,5 @@
 {
-  "name": "@ralvarezdev/tokens",
+  "name": "@ralvarez-ts/tokens",
   "version": "0.1.16",
   "description": "Neutral, framework-agnostic design tokens: CSS variables plus a typed TS mirror.",
   "license": "UNLICENSED",
@@ -8,7 +8,7 @@
     "./src/tokens.css",
     "./src/calm.css"
   ],
-  "repository": "github:ralvarezdev/tokens",
+  "repository": "github:ralvarez-ts/tokens",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",

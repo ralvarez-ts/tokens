@@ -1,4 +1,4 @@
-/* @ralvarezdev/tokens — neutral, domain-agnostic design tokens.
+/* @ralvarez-ts/tokens — neutral, domain-agnostic design tokens.
  *
  * One concern per value: every semantic role gets its own variable even when
  * two roles share a value today, so roles can be differentiated later without
