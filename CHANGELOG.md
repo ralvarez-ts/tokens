@@ -6,6 +6,8 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.17] - 2026-11-03
+
 ### Added
 
 - Base roles a style can repaint without touching the accent: `--color-primary`, `--color-on-primary`,
