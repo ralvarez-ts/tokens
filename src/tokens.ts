@@ -33,6 +33,12 @@ export interface ThemeColors {
   dangerText: string
   successText: string
   warningText: string
+  // Primary action fill and its label. Aliases of accentSolid/onAccent by default;
+  // a style layer may repaint them without touching the accent.
+  primary: string
+  onPrimary: string
+  // The focus-ring colour (the accent by default).
+  focus: string
 }
 
 export const colors: Record<ThemeMode, ThemeColors> = {
@@ -60,6 +66,9 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     dangerText: '#ff8a83',
     successText: '#4cc789',
     warningText: '#e0b04a',
+    primary: '#007d94',
+    onPrimary: '#ffffff',
+    focus: '#0090ab',
   },
   light: {
     bg: '#f1f2f3',
@@ -85,6 +94,9 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     dangerText: '#9d2a24',
     successText: '#135c36',
     warningText: '#6b4d08',
+    primary: '#007085',
+    onPrimary: '#ffffff',
+    focus: '#007085',
   },
 }
 
@@ -104,10 +116,14 @@ export const radius = {
   control: 4,
   chip: 3,
   badge: 8,
+  pill: 999,
 } as const
 
 // Chip height (px) — status chips / tags.
 export const chipH = 17
+
+// Label case for nav group / palette group / status-popover headings (mirrors --label-transform).
+export const labelTransform = 'uppercase' as const
 
 // Card footer floor heights (px).
 export const footerH = { stats: 44, summary: 36, pager: 32 } as const

@@ -6,6 +6,19 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Base roles a style can repaint without touching the accent: `--color-primary`, `--color-on-primary`,
+  `--color-focus`, `--radius-pill`, `--label-transform`, plus `--seg-track` / `--seg-thumb` defaults. Their
+  defaults reproduce the existing look.
+- The `sharp` layer (`src/sharp.css`, `src/sharp.ts`): square radii, no shadows, ink primary, ink focus ring,
+  sentence-case labels.
+
+### Changed
+
+- The `calm` layer is now `soft` (`src/soft.css`, `src/soft.ts`). `calm.css` and the `calm*` JS exports remain as
+  deprecated aliases for one release.
+
 ## [0.1.16] - 2026-10-20
 
 ### Added

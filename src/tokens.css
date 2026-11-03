@@ -41,6 +41,10 @@
      `-on-accent` is the label colour that goes on `-accent-solid`. */
   --color-accent-solid: #007d94;
   --color-on-accent: #ffffff;
+  /* Primary action fill. An alias of the accent today, so a style can repaint the primary button without
+     repainting the accent; `-on-primary` is its label colour. */
+  --color-primary: var(--color-accent-solid);
+  --color-on-primary: var(--color-on-accent);
 
   /* Status — self-contained semantic roles (apps map their domain onto them).
      The fills are for surfaces and swatches; `-text` tones are the AA-safe
@@ -83,6 +87,7 @@
   --radius-control: 4px;
   --radius-chip: 3px;
   --radius-badge: 8px;
+  --radius-pill: 999px;
   --chip-h: 1.0625rem; /* 17px — status chip / tag height */
   --footer-stats-h: 2.75rem; /* 44px — card footer, four stats */
   --footer-summary-h: 2.25rem; /* 36px — card footer, summary row */
@@ -131,6 +136,14 @@
 :root {
   color-scheme: dark;
   accent-color: var(--color-accent);
+
+  /* The focus ring colour, separate from the accent so a style can make it ink. */
+  --color-focus: var(--color-accent);
+  /* Label case for nav group / palette group / status-popover headings. The base look is uppercase. */
+  --label-transform: uppercase;
+  /* Segmented control: the recessed track and the thumb under the selected option. */
+  --seg-track: var(--color-surface);
+  --seg-thumb: var(--color-accent-tint);
 
   --shadow-glow: 0 0 20px color-mix(in srgb, var(--color-accent) 25%, transparent);
   --shadow-inset-glow: inset 0 0 20px color-mix(in srgb, var(--color-accent) 8%, transparent);

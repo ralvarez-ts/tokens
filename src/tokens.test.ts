@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { colors, colorsFor, fontSize, heatFor, tracking } from './tokens'
+import { colors, colorsFor, fontSize, heatFor, labelTransform, radius, tracking } from './tokens'
 
 describe('tokens', () => {
   it('exposes both neutral themes', () => {
@@ -161,6 +161,25 @@ describe('tokens', () => {
       const c = colorsFor(mode)
       expect(ratio(c.onAccent, c.accentSolid), `${mode} on-accent`).toBeGreaterThanOrEqual(4.5)
     }
+  })
+
+  // The base roles a style layer repaints. Their defaults must reproduce today's look.
+  it('ships the primary, focus, pill and label roles with today\'s values', () => {
+    for (const mode of ['dark', 'light'] as const) {
+      const c = colorsFor(mode)
+      expect(c.primary, `${mode} primary`).toBe(c.accentSolid)
+      expect(c.onPrimary, `${mode} on-primary`).toBe(c.onAccent)
+      expect(c.focus, `${mode} focus`).toBe(c.accent)
+    }
+    expect(radius.pill).toBe(999)
+    expect(labelTransform).toBe('uppercase')
+
+    const css = readFileSync(new URL('./tokens.css', import.meta.url), 'utf8')
+    expect(css).toContain('--color-primary: var(--color-accent-solid);')
+    expect(css).toContain('--color-on-primary: var(--color-on-accent);')
+    expect(css).toContain('--color-focus: var(--color-accent);')
+    expect(css).toContain('--radius-pill: 999px;')
+    expect(css).toContain('--label-transform: uppercase;')
   })
 
   // Nothing below 11px, and caps tracking stays legible.
