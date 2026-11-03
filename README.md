@@ -17,8 +17,6 @@ Kit work is tracked in [`../ui/docs/BACKLOG.md`](../ui/docs/BACKLOG.md).
   `soft.test.ts` keeps the pair in step.
 - `src/sharp.css` / `src/sharp.ts` — the opt-in `sharp` layer (`data-style="sharp"`):
   square, flat, ink primary and ink focus ring. It replaces `soft`, not stacks on it.
-- `src/calm.css` / `src/calm.ts` — deprecated aliases: `calm` is the old name of
-  `soft`. Kept for one release.
 
 ## Develop
 

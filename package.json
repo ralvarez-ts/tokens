@@ -1,14 +1,13 @@
 {
   "name": "@ralvarez-ts/tokens",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "description": "Neutral, framework-agnostic design tokens: CSS variables plus a typed TS mirror.",
   "license": "UNLICENSED",
   "type": "module",
   "sideEffects": [
     "./src/tokens.css",
     "./src/soft.css",
-    "./src/sharp.css",
-    "./src/calm.css"
+    "./src/sharp.css"
   ],
   "repository": "github:ralvarez-ts/tokens",
   "exports": {
@@ -18,15 +17,13 @@
     },
     "./tokens.css": "./src/tokens.css",
     "./soft.css": "./src/soft.css",
-    "./sharp.css": "./src/sharp.css",
-    "./calm.css": "./src/calm.css"
+    "./sharp.css": "./src/sharp.css"
   },
   "files": [
     "dist",
     "src/tokens.css",
     "src/soft.css",
-    "src/sharp.css",
-    "src/calm.css"
+    "src/sharp.css"
   ],
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.json --emitDeclarationOnly && node scripts/build.mjs",

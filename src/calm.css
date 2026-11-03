@@ -1,5 +1,0 @@
-/* @ralvarez-ts/tokens — deprecated alias. `calm` is now `soft`; this file keeps an existing
- * `@ralvarez-ts/tokens/calm.css` import working for one release. Import `soft.css` instead.
- */
-
-@import "./soft.css";

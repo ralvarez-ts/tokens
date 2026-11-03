@@ -6,6 +6,13 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.18] - 2026-11-03
+
+### Removed
+
+- The `calm` aliases: `src/calm.css`, `src/calm.ts` and the `calm*` exports. `calm` was the old name of
+  `soft`; the one-release deprecation window closed. Import `soft.css` and use `data-style="soft"`.
+
 ## [0.1.17] - 2026-11-03
 
 ### Added

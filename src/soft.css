@@ -2,16 +2,14 @@
  * figures in the sans face. It sets the same custom properties tokens.css does and adds none.
  *
  * Opt in by importing this file after tokens.css and setting `data-style="soft"` on <html>, next to
- * `data-theme`. An app that does neither is untouched. `data-style="calm"` still works: `calm` is the
- * deprecated old name of this layer.
+ * `data-theme`. An app that does neither is untouched.
  *
  * Kept: --color-border-strong (the control boundary stays >= 3:1), every status tone and the accent fill.
  * Shadows are plain custom properties here too (Tailwind inlines a theme shadow's value).
  * The typed mirror is soft.ts; soft.test.ts keeps the two in step.
  */
 
-:root[data-style="soft"],
-:root[data-style="calm"] {
+:root[data-style="soft"] {
   /* Radius: card 16 / control 10 / small 8. Chips become pills. */
   --radius-sm: 8px;
   --radius-md: 10px;
@@ -32,8 +30,7 @@
   --gap-card: 12px;
 }
 
-:root[data-style="soft"]:not([data-theme="light"]),
-:root[data-style="calm"]:not([data-theme="light"]) {
+:root[data-style="soft"]:not([data-theme="light"]) {
   --color-bg: #0c0e11;
   --color-surface: #12151a;
   --color-card: #171b21;
@@ -51,8 +48,7 @@
   --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px -12px rgba(0, 0, 0, 0.6);
 }
 
-:root[data-style="soft"][data-theme="light"],
-:root[data-style="calm"][data-theme="light"] {
+:root[data-style="soft"][data-theme="light"] {
   --color-bg: #f4f5f7;
   --color-surface: #eceef1;
   --color-card: #ffffff;
