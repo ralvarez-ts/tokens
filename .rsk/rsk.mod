@@ -1,6 +1,6 @@
 version = 1
 tools = ["claude-code", "opencode"]
-pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-author", "docs-architect", "token-economy", "adhd-mode"]
+pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-author", "docs-architect", "token-economy", "adhd-mode", "test-designer"]
 
 [skills]
   adhd-mode = "*"
@@ -9,4 +9,5 @@ pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-auth
   frontend-design = "*"
   repo-tooling-architect = "*"
   rsk-guide = "*"
+  test-designer = "*"
   token-economy = "*"
