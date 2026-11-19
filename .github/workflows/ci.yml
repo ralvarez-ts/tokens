@@ -1,0 +1,36 @@
+# Manual-dispatch only, deliberately: no push/tag/pull_request triggers, so
+# nothing runs on GitHub-hosted (billed) runners unless asked for. CI runs
+# locally via `act`: `task ci:local` (see Taskfile.yml).
+name: ci
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "26.5.0"
+      # pnpm through corepack (Node 25+ no longer bundles it, so install it).
+      - name: Enable pnpm
+        run: |
+          npm install --global corepack@0.34.0
+          corepack enable
+          corepack prepare pnpm@11.11.0 --activate
+      - name: Resolve pnpm store
+        id: pnpm-store
+        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ${{ steps.pnpm-store.outputs.path }}
+          key: pnpm-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: pnpm-${{ runner.os }}-
+      - run: pnpm install --frozen-lockfile
+      # Logic tier first: a failing test skips the slower build and typecheck.
+      - run: pnpm test
+      - run: pnpm typecheck
+      - run: pnpm build
