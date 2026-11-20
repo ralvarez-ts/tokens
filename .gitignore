@@ -10,3 +10,6 @@ dist/
 # rsk installs skills per machine; .rsk/ records what to install
 .claude/
 .opencode/skills/
+
+# rsk skill links (generated)
+.opencode/
