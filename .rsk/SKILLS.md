@@ -67,7 +67,7 @@ Full guide: invoke the repo-tooling-architect skill.
 
 ## frontend-design
 
-- frontend-design (no digest, and not readable here; is it installed?)
+- frontend-design: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
 
 ## commit-author v1.12.2
 
