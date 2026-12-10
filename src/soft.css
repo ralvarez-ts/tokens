@@ -57,8 +57,8 @@
   --color-border: #e3e6ea;
   --color-card-border: #e3e6ea;
   --color-text: #14171a;
-  --color-muted: #565d66;
-  --color-faint: #5a616b;
+  --color-muted: #3d434b;
+  --color-faint: #646b72; /* light: 4.95:1 on the page, 4.65:1 on the field; muted is 9.2:1, so the two tiers read apart (faint was #5a616b, the same grey as muted) */
   --color-accent-text: #00677d;
   --color-accent-tint: rgba(0, 117, 140, 0.1);
   --color-accent-solid: #00758c;

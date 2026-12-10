@@ -6,6 +6,13 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Light theme (`sharp` and `soft`): `--color-muted` is `#3d434b` (9.2:1 on the page, was `#565d66`, 6.1:1), and
+  `--color-faint` is `#646b72` (4.95:1 on the page, 4.65:1 on the field; was `#5a616b`). The two tiers were the same
+  grey; now they read apart and both pass AA on every light surface. Dark theme unchanged. The typed mirrors in
+  `sharp.ts` and `soft.ts` follow.
+
 ## [0.1.18] - 2026-11-03
 
 ### Removed
