@@ -26,11 +26,14 @@
     "src/sharp.css"
   ],
   "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
     "build": "rm -rf dist && tsc -p tsconfig.json --emitDeclarationOnly && node scripts/build.mjs",
     "test": "vitest run",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.9",
     "esbuild": "^0.28.2",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"

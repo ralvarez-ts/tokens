@@ -32,5 +32,6 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # Logic tier first: a failing test skips the slower build and typecheck.
       - run: pnpm test
+      - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm build
