@@ -1,5 +1,5 @@
 version = 1
-tools = ["claude-code", "opencode"]
+tools = ["claude-code", "opencode", "antigravity"]
 pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-author", "docs-architect", "token-economy", "adhd-mode", "test-designer", "comment-hygiene"]
 
 [skills]
