@@ -1,0 +1,93 @@
+/* Semantic roles. Components read these, never a palette value. Each role
+   names a job and may share a value with another role today, so the next
+   palette move is this file plus the package. */
+:root {
+  /* Surfaces: page < sunken < raised; hover sits on the raised one. */
+  --surface-page: var(--color-bg);
+  --surface-raised: var(--color-card);
+  --surface-sunken: var(--color-surface);
+  --surface-hover: var(--color-elevated);
+  --surface-field: var(--color-field);
+
+  /* Text */
+  --text-strong: var(--color-text);
+  --text-muted: var(--color-muted);
+  --text-faint: var(--color-faint);
+  --text-accent: var(--color-accent-text);
+
+  /* Borders */
+  --border-subtle: var(--color-border);
+  --border-control: var(--color-border-strong);
+
+  /* Accent marks (current row, active tab, KPI rule) and the inverted action */
+  --mark-accent: var(--color-accent);
+  --action-fill: var(--color-primary);
+  --action-fill-hover: var(--color-muted);
+  --action-label: var(--color-on-primary);
+
+  /* Status. Shape and text carry the meaning too; colour is never alone. */
+  --status-ok: var(--color-success-text);
+  --status-warn: var(--color-warning-text);
+  --status-danger: var(--color-danger-text);
+
+  /* Shape and chrome */
+  --radius-panel: var(--radius-card);
+  --radius-control: var(--radius-sm);
+  --size-body: 14px;
+  --size-small: 12px;
+  --size-label: 12px;
+  --size-meta: 12px;
+  --size-micro: 12px;
+  --size-crumb: 13px;
+  --size-brand: 16px;
+  --size-avatar: 12px;
+  --size-title: 20px;
+  --size-item-title: 20px;
+  --size-kpi: 38px;
+  --bar-height: 52px;
+  --control-height: 38px;
+  --control-height-sm: 30px;
+  --chip-height: 22px;
+  --tag-height: 22px;
+  --mark-size: 24px;
+  --avatar-size: 26px;
+  --mark-width: 3px;
+  --action-bar-width: 2px;
+  --rail-width: 230px;
+  --inspector-width: 440px;
+  --content-width: 1200px;
+
+  /* Spacing: 4 px steps, plus the handful of half steps the density needs. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 64px;
+
+  /* Motion: the package's steps, plus the theme wipe. */
+  --duration-1: var(--duration-fast);
+  --duration-2: var(--duration-base);
+  --duration-3: var(--duration-slow);
+  --duration-4: 450ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-1: 0ms;
+    --duration-2: 0ms;
+    --duration-3: 0ms;
+    --duration-4: 0ms;
+  }
+}
+
+/* Coarse pointers get a 44 px control; the 30 px filter row is fine-pointer only. */
+@media (pointer: coarse) {
+  :root {
+    --control-height: 44px;
+    --control-height-sm: 44px;
+  }
+}

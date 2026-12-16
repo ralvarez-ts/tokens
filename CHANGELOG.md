@@ -6,6 +6,14 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.19] - 2026-12-16
+
+### Added
+
+- `roles.css` (`@ralvarez-ts/tokens/roles.css`): the semantic role aliases (`--surface-*`, `--text-*`,
+  `--border-*`, `--status-*`, spacing, shape and motion steps) that apps layer over `tokens.css` and
+  `sharp.css`. Moved from ralvadocket so every app can share the same semantic names.
+
 ### Changed
 
 - Light theme (`sharp` and `soft`): `--color-muted` is `#3d434b` (9.2:1 on the page, was `#565d66`, 6.1:1), and
