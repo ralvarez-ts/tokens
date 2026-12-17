@@ -75,3 +75,9 @@ version = 2
   version = "0.4.2"
   source = "@ralvarez-ai/ralvaskills"
   transport = "registry"
+
+[[skills]]
+  name = "notebook-source-writer"
+  version = "1.0.0"
+  source = "@ralvarez-ai/ralvaskills"
+  transport = "registry"

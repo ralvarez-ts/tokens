@@ -10,6 +10,7 @@ pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-auth
   docs-architect = "*"
   frontend-design = "*"
   guardrail-builder = "*"
+  notebook-source-writer = "*"
   repo-tooling-architect = "*"
   rsk-guide = "*"
   test-designer = "*"
