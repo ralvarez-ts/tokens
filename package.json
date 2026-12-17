@@ -32,7 +32,7 @@
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "build": "rm -rf dist && tsc -p tsconfig.json --emitDeclarationOnly && node scripts/build.mjs",
-    "test": "vitest run",
+    "test": "vitest run --maxWorkers=${TEST_WORKERS:-2}",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
