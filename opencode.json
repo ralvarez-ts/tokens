@@ -11,6 +11,15 @@
       ],
       "enabled": true,
       "type": "local"
+    },
+    "rbg": {
+      "command": [
+        "rbg",
+        "mcp",
+        "--read-only"
+      ],
+      "enabled": true,
+      "type": "local"
     }
   }
 }

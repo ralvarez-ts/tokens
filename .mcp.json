@@ -5,6 +5,13 @@
         "mcp"
       ],
       "command": "rsk"
+    },
+    "rbg": {
+      "args": [
+        "mcp",
+        "--read-only"
+      ],
+      "command": "rbg"
     }
   }
 }
