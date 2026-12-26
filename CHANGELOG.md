@@ -6,6 +6,11 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Default `--nav-active-{color,weight,shadow}` and `--preview-{dark,light}-{bg,bar,accent}`
+  chrome tokens in `roles.css` for app console theme previews and active navigation states.
+
 ## [0.2.0] - 2026-12-26
 
 ### Added

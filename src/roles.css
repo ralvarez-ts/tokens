@@ -52,6 +52,15 @@
   --card-title-tracking: 0;
   --card-title-transform: none;
   --nav-radius: 0;
+  --nav-active-color: var(--color-text);
+  --nav-active-weight: 600;
+  --nav-active-shadow: none;
+  --preview-dark-bg: var(--color-bg);
+  --preview-dark-bar: var(--color-border-strong);
+  --preview-dark-accent: var(--color-accent);
+  --preview-light-bg: #f4f6f8;
+  --preview-light-bar: #d3d8de;
+  --preview-light-accent: var(--color-accent);
   --page-title-size: 2rem;
   --page-title-leading: 1.1;
   --page-title-tracking: -0.03em;
