@@ -77,10 +77,10 @@
 
 @media (prefers-reduced-motion: reduce) {
   :root {
-    --duration-1: 0ms;
-    --duration-2: 0ms;
-    --duration-3: 0ms;
-    --duration-4: 0ms;
+    --duration-1: 0.01ms;
+    --duration-2: 0.01ms;
+    --duration-3: 0.01ms;
+    --duration-4: 0.01ms;
   }
 }
 
