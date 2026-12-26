@@ -6,6 +6,20 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-26
+
+### Added
+
+- `landing.css` (`@ralvarez-ts/tokens/landing.css`): opt-in landing-page layout, spacing,
+  specular, view-transition, and motion tokens (`--measure`, `--container`, `--gutter`,
+  `--space-1..9`, `--duration-1..4` with `0s` reduced-motion reset, `--ease-out`,
+  `--ease-in-out`, `--ease-spring`, `--specular-color`). Kept separate from `roles.css`
+  so SPAs keep their tighter spacing and motion steps.
+- Shared SPA chrome aliases in `roles.css`: `--control-h` / `--control-h-sm` (aliased to
+  `--control-height` / `--control-height-sm` so coarse-pointer 44px propagates),
+  `--card-title-tracking`, `--card-title-transform`, `--nav-radius`, and
+  `--page-title-{size,leading,tracking,weight}`.
+
 ## [0.1.19] - 2026-12-16
 
 ### Added

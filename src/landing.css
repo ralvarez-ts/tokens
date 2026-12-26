@@ -1,0 +1,77 @@
+/* Opt-in landing-page layout, spacing, specular, and motion tokens.
+ * Layered after tokens.css + sharp.css (or soft.css). Kept separate from
+ * roles.css so app SPAs keep their tighter spacing and motion steps. */
+:root {
+  --measure: 1200px;
+  --container: var(--measure);
+  --gutter: clamp(16px, 4vw, 48px);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+  --space-9: 112px;
+
+  --duration-1: 160ms;
+  --duration-2: 320ms;
+  --duration-3: 640ms;
+  --duration-4: 1100ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: linear(
+    0,
+    0.009,
+    0.035 2.1%,
+    0.141 4.4%,
+    0.723 12.9%,
+    0.938 16.7%,
+    1.017 19.4%,
+    1.067,
+    1.099 24.3%,
+    1.108 26%,
+    1.1,
+    1.079 30.6%,
+    1.017 38.5%,
+    0.994 42.3%,
+    0.98 47.9%,
+    0.997 66.5%,
+    1.001 76.5%,
+    1
+  );
+
+  --specular-color: var(--text-strong);
+}
+
+/* Theme switch uses View Transitions only when motion is allowed. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html[data-vt="local"] {
+  view-transition-name: none;
+}
+html[data-vt="local"] ::view-transition {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-1: 0s;
+    --duration-2: 0s;
+    --duration-3: 0s;
+    --duration-4: 0s;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}

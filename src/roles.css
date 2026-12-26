@@ -47,6 +47,15 @@
   --bar-height: 52px;
   --control-height: 38px;
   --control-height-sm: 30px;
+  --control-h: var(--control-height);
+  --control-h-sm: var(--control-height-sm);
+  --card-title-tracking: 0;
+  --card-title-transform: none;
+  --nav-radius: 0;
+  --page-title-size: 2rem;
+  --page-title-leading: 1.1;
+  --page-title-tracking: -0.03em;
+  --page-title-weight: 650;
   --chip-height: 22px;
   --tag-height: 22px;
   --mark-size: 24px;

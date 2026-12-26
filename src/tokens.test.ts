@@ -202,4 +202,41 @@ describe("tokens", () => {
     expect(css).toContain("--text-caps: 0.6875rem;");
     expect(css).toContain("--tracking-caps: 0.06em;");
   });
+
+  it("ships landing layout/motion tokens with reduced-motion collapse", () => {
+    const css = readFileSync(new URL("./landing.css", import.meta.url), "utf8");
+    for (const token of [
+      "--measure: 1200px;",
+      "--container: var(--measure);",
+      "--gutter: clamp(16px, 4vw, 48px);",
+      "--space-9: 112px;",
+      "--duration-1: 160ms;",
+      "--duration-4: 1100ms;",
+      "--ease-out:",
+      "--ease-in-out:",
+      "--ease-spring:",
+      "--specular-color: var(--text-strong);",
+    ]) {
+      expect(css).toContain(token);
+    }
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)[\s\S]*--duration-1: 0s;/);
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)[\s\S]*--duration-4: 0s;/);
+  });
+
+  it("exposes shared SPA chrome aliases in roles.css", () => {
+    const css = readFileSync(new URL("./roles.css", import.meta.url), "utf8");
+    for (const token of [
+      "--control-h: var(--control-height);",
+      "--control-h-sm: var(--control-height-sm);",
+      "--card-title-tracking: 0;",
+      "--card-title-transform: none;",
+      "--nav-radius: 0;",
+      "--page-title-size: 2rem;",
+      "--page-title-leading: 1.1;",
+      "--page-title-tracking: -0.03em;",
+      "--page-title-weight: 650;",
+    ]) {
+      expect(css).toContain(token);
+    }
+  });
 });

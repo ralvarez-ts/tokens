@@ -1,6 +1,6 @@
 {
   "name": "@ralvarez-ts/tokens",
-  "version": "0.1.19",
+  "version": "0.2.0",
   "description": "Neutral, framework-agnostic design tokens: CSS variables plus a typed TS mirror.",
   "license": "UNLICENSED",
   "type": "module",
@@ -8,7 +8,8 @@
     "./src/tokens.css",
     "./src/soft.css",
     "./src/sharp.css",
-    "./src/roles.css"
+    "./src/roles.css",
+    "./src/landing.css"
   ],
   "repository": "github:ralvarez-ts/tokens",
   "exports": {
@@ -19,14 +20,16 @@
     "./tokens.css": "./src/tokens.css",
     "./soft.css": "./src/soft.css",
     "./sharp.css": "./src/sharp.css",
-    "./roles.css": "./src/roles.css"
+    "./roles.css": "./src/roles.css",
+    "./landing.css": "./src/landing.css"
   },
   "files": [
     "dist",
     "src/tokens.css",
     "src/soft.css",
     "src/sharp.css",
-    "src/roles.css"
+    "src/roles.css",
+    "src/landing.css"
   ],
   "scripts": {
     "lint": "biome check .",
