@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { colors, colorsFor, fontSize, heatFor, labelTransform, radius, tracking } from "./tokens";
+import { colors, colorsFor, fontSize, heatFor, labelTransform, landingBreakpoints, radius, tracking } from "./tokens";
 
 describe("tokens", () => {
   it("exposes both neutral themes", () => {
@@ -209,6 +209,17 @@ describe("tokens", () => {
       "--measure: 1200px;",
       "--container: var(--measure);",
       "--gutter: clamp(16px, 4vw, 48px);",
+      "--bp-mobile: 640px;",
+      "--bp-tablet: 900px;",
+      "--bp-desktop: 1000px;",
+      "--bp-wide: 1360px;",
+      "--type-caption: var(--text-3xs);",
+      "--type-small: 14px;",
+      "--type-body: 16px;",
+      "--type-lede: clamp(17px, 1.6vw, 20px);",
+      "--type-display-sm: clamp(34px, 4.4vw, 56px);",
+      "--type-display: clamp(48px, 8vw, 104px);",
+      "--accent-product: var(--color-accent-text);",
       "--space-9: 112px;",
       "--duration-1: 160ms;",
       "--duration-4: 1100ms;",
@@ -219,6 +230,7 @@ describe("tokens", () => {
     ]) {
       expect(css).toContain(token);
     }
+    expect(landingBreakpoints).toEqual({ mobile: 640, tablet: 900, desktop: 1000, wide: 1360 });
     expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)[\s\S]*--duration-1: 0s;/);
     expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)[\s\S]*--duration-4: 0s;/);
   });

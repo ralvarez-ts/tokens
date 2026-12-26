@@ -137,6 +137,14 @@ export const fontSize = {
   hero: 38,
 } as const;
 
+// Named landing breakpoints (px) — mirrors --bp-* in landing.css.
+export const landingBreakpoints = {
+  mobile: 640,
+  tablet: 900,
+  desktop: 1000,
+  wide: 1360,
+} as const;
+
 // Layout (px).
 export const layout = {
   kpi: 76,

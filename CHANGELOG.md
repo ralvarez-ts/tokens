@@ -6,23 +6,21 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-### Added
-
-- Default `--nav-active-{color,weight,shadow}` and `--preview-{dark,light}-{bg,bar,accent}`
-  chrome tokens in `roles.css` for app console theme previews and active navigation states.
-
 ## [0.2.0] - 2026-12-26
 
 ### Added
 
 - `landing.css` (`@ralvarez-ts/tokens/landing.css`): opt-in landing-page layout, spacing,
-  specular, view-transition, and motion tokens (`--measure`, `--container`, `--gutter`,
-  `--space-1..9`, `--duration-1..4` with `0s` reduced-motion reset, `--ease-out`,
-  `--ease-in-out`, `--ease-spring`, `--specular-color`). Kept separate from `roles.css`
-  so SPAs keep their tighter spacing and motion steps.
+  6-step type scale (`--type-{caption,small,body,lede,display-sm,display}`),
+  `--accent-product` fallback role, named breakpoints (`--bp-{mobile,tablet,desktop,wide}`
+  mirrored as `landingBreakpoints` in TS), specular, view-transition, and motion tokens
+  (`--measure`, `--container`, `--gutter`, `--space-1..9`, `--duration-1..4` with `0s`
+  reduced-motion reset, `--ease-out`, `--ease-in-out`, `--ease-spring`, `--specular-color`).
+  Kept separate from `roles.css` so SPAs keep their tighter spacing and motion steps.
 - Shared SPA chrome aliases in `roles.css`: `--control-h` / `--control-h-sm` (aliased to
   `--control-height` / `--control-height-sm` so coarse-pointer 44px propagates),
-  `--card-title-tracking`, `--card-title-transform`, `--nav-radius`, and
+  `--card-title-tracking`, `--card-title-transform`, `--nav-radius`,
+  `--nav-active-{color,weight,shadow}`, `--preview-{dark,light}-{bg,bar,accent}`, and
   `--page-title-{size,leading,tracking,weight}`.
 
 ## [0.1.19] - 2026-12-16
