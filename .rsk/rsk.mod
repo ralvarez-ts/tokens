@@ -6,6 +6,7 @@ pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-auth
   "@ralvarezdev/skills/ralvabacklog" = "*"
   adhd-mode = "*"
   blast-radius-reviewer = "*"
+  ci-cd-architect = "*"
   comment-hygiene = "*"
   commit-author = "*"
   docs-architect = "*"

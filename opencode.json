@@ -3,18 +3,18 @@
     ".rsk/SKILLS.md"
   ],
   "mcp": {
-    "rsk": {
+    "rbg": {
       "command": [
-        "rsk",
+        "rbg",
         "mcp",
         "--read-only"
       ],
       "enabled": true,
       "type": "local"
     },
-    "rbg": {
+    "rsk": {
       "command": [
-        "rbg",
+        "rsk",
         "mcp",
         "--read-only"
       ],
