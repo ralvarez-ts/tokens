@@ -10,8 +10,10 @@
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
+    // Avoid typecheck churn from third-party .d.ts files.
     "skipLibCheck": true,
     "isolatedModules": true,
+    "erasableSyntaxOnly": true,
     "moduleDetection": "force",
     "verbatimModuleSyntax": true,
     "noUnusedLocals": true,
