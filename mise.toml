@@ -1,0 +1,3 @@
+[tools]
+"github:ralvarez-ai/ralvaskills" = "3.11.0"
+"go:go.ralva.dev/ralvabacklog/cmd/rbg" = "0.3.0"

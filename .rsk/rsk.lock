@@ -8,7 +8,7 @@ version = 2
 
 [[skills]]
   name = "repo-tooling-architect"
-  version = "1.17.0"
+  version = "1.18.0"
   source = "@ralvarez-ai/ralvaskills"
   transport = "registry"
 
@@ -30,7 +30,7 @@ version = 2
 
 [[skills]]
   name = "docs-architect"
-  version = "1.5.0"
+  version = "1.6.0"
   source = "@ralvarez-ai/ralvaskills"
   transport = "registry"
 
