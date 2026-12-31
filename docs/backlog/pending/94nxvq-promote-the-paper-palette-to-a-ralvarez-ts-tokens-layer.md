@@ -18,3 +18,5 @@ Consumer evidence: `ralvafi#xk41n1`.
 Done when the palette comes from `@ralvarez-ts/tokens` and the drift check is gone.
 
 Also included: the hybrid structural layer (`hybrid.css` `data-style="hybrid"`: 4/6/8/20px radius ladder, `--control-h`/`--control-h-sm`, coarse-pointer 44px fallback, ink focus tokens, panel shadow) from `ralvafi/docs/reviews/2026-12-24-ui-package-contributions.md`, leaving only RalvaFi's ink-and-paper palette overrides in `web/`.
+
+Progress 2026-12-31: `hybrid.css`/`hybrid.ts` and `paper.css`/`paper.ts` shipped in `@ralvarez-ts/tokens` 0.3.0 (with contrast tests). Remaining: migrate `ralvafi` web/site to the package layers and delete its local `hybrid.css` + drift check (`web/scripts/sync-shared.mjs`).
