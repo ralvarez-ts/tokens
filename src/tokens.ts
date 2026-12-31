@@ -49,7 +49,7 @@ export const colors: Record<ThemeMode, ThemeColors> = {
     elevated: "#1a1b1d",
     border: "#232527",
     cardBorder: "#232527",
-    borderStrong: "#5c6065",
+    borderStrong: "#6a6f75",
     field: "#1a1b1d",
     text: "#d6d8da",
     muted: "#9a9ea3",
@@ -117,7 +117,14 @@ export const radius = {
   chip: 3,
   badge: 8,
   pill: 999,
+  sheet: 16,
 } as const;
+
+// Control height ladder (px).
+export const control = { h: 40, hSm: 32, cardHeaderH: 44 } as const;
+
+// Motion durations (ms) and the calm easing curve.
+export const calmMotion = { easeCalm: "cubic-bezier(0.22, 1, 0.36, 1)", micro: 140, panel: 220 } as const;
 
 // Chip height (px) — status chips / tags.
 export const chipH = 17;

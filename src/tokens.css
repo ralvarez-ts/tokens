@@ -23,7 +23,7 @@
   --color-elevated: #1a1b1d; /* hover, sub-rows, fields */
   --color-border: #232527; /* hairline: dividers, card edges, table rows */
   --color-card-border: #232527;
-  --color-border-strong: #5c6065; /* >=3:1 control boundary (WCAG 1.4.11) */
+  --color-border-strong: #6a6f75; /* >=3:1 control boundary on card/elevated dark surfaces (WCAG 1.4.11) */
   --color-control-border: var(--color-border-strong);
   --color-field: var(--color-elevated);
 
@@ -88,6 +88,11 @@
   --radius-chip: 3px;
   --radius-badge: 8px;
   --radius-pill: 999px;
+  --radius-sheet: 16px;
+  /* Control height ladder: desktop default, compact, and the header band. */
+  --control-h: 2.5rem; /* 40px */
+  --control-h-sm: 2rem; /* 32px */
+  --card-header-h: 2.75rem; /* 44px */
   --chip-h: 1.0625rem; /* 17px — status chip / tag height */
   --footer-stats-h: 2.75rem; /* 44px — card footer, four stats */
   --footer-summary-h: 2.25rem; /* 36px — card footer, summary row */
@@ -128,6 +133,9 @@
   --duration-pulse: 1.5s; /* skeleton pulse */
   --duration-spin: 700ms; /* spinner rotation */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 140ms;
+  --duration-panel: 220ms;
 }
 
 /* Native chrome follows color-scheme; accent-color tints form controls.

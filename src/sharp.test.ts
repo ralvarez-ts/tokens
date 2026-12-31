@@ -112,6 +112,12 @@ describe("sharp layer", () => {
       expect(ratio(t.onPrimary, t.primary), `${mode} on-primary`).toBeGreaterThanOrEqual(4.5);
     });
 
+    it(`keeps the ${mode} control boundary at or above 3:1 on card and elevated (WCAG 1.4.11)`, () => {
+      const t = c();
+      for (const surface of [t.card, t.elevated]) {
+        expect(ratio(t.borderStrong, surface), `${mode} border-strong on ${surface}`).toBeGreaterThanOrEqual(3);
+      }
+    });
     it(`keeps the ${mode} ink focus ring above 3:1 on bg, surface and card`, () => {
       const t = c();
       for (const surface of [t.bg, t.surface, t.card]) {

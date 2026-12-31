@@ -1,0 +1,59 @@
+/* @ralvarez-ts/tokens — the "paper" palette layer: warm Ink & Paper over the hybrid style.
+ * Opt in by importing this file after tokens.css and hybrid.css and setting
+ * data-style="hybrid" + data-theme on <html>. It repaints colour roles only; radii, control
+ * heights and shadows belong to hybrid.css.
+ *
+ * The typed mirror is paper.ts; paper.test.ts keeps the two in step.
+ */
+
+:root[data-style="hybrid"]:not([data-theme="light"]) {
+  --color-bg: #131311;
+  --color-surface: #1b1b18;
+  --color-card: #1f1f1c;
+  --color-elevated: #282724;
+  --color-field: #1f1f1c;
+  --color-border: #2c2b26;
+  --color-card-border: #2c2b26;
+  --color-border-strong: #77735f;
+  --color-control-border: #77735f;
+
+  --color-text: #efebe0;
+  --color-muted: #a39e90;
+  --color-faint: #979284;
+
+  --color-accent: #efebe0;
+  --color-accent-text: #efebe0;
+  --color-accent-tint: rgba(239, 235, 224, 0.12);
+  --color-accent-solid: #efebe0;
+  --color-on-accent: #131311;
+  --color-primary: #efebe0;
+  --color-on-primary: #131311;
+  --color-focus: #efebe0;
+  --font-values: var(--font-mono);
+}
+
+:root[data-style="hybrid"][data-theme="light"] {
+  --color-bg: #f3efe6;
+  --color-surface: #fbf9f4;
+  --color-card: #fbf9f4;
+  --color-elevated: #e8e3d6;
+  --color-field: #fbf9f4;
+  --color-border: #d8d2c2;
+  --color-card-border: #d8d2c2;
+  --color-border-strong: #85806f;
+  --color-control-border: #85806f;
+
+  --color-text: #16150f;
+  --color-muted: #575346;
+  --color-faint: #665f50;
+
+  --color-accent: #16150f;
+  --color-accent-text: #16150f;
+  --color-accent-tint: rgba(22, 21, 15, 0.08);
+  --color-accent-solid: #16150f;
+  --color-on-accent: #f3efe6;
+  --color-primary: #16150f;
+  --color-on-primary: #f3efe6;
+  --color-focus: #16150f;
+  --font-values: var(--font-mono);
+}

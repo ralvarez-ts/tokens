@@ -1,0 +1,59 @@
+/* @ralvarez-ts/tokens — the "hybrid" style layer (Soft Paper Console): the soft radius ladder,
+ * compact desktop controls that grow to 44px on a coarse pointer, ink focus/selection, quiet
+ * shadows and calm motion. Opt in with data-style="hybrid" on <html>; pair with paper.css for
+ * the warm Ink & Paper palette, or leave the neutral tokens in place.
+ *
+ * It carries no palette: the colour roles stay in tokens.css. The typed mirror is hybrid.ts;
+ * hybrid.test.ts keeps the two in step.
+ */
+
+:root[data-style="hybrid"] {
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-card: 8px;
+  --radius-control: 6px;
+  --radius-chip: 6px;
+  --radius-badge: 999px;
+  --radius-pill: 999px;
+  --radius-sheet: 20px;
+
+  --control-h: 2.25rem; /* 36px */
+  --control-h-sm: 1.875rem; /* 30px */
+  --card-header-h: 2.75rem; /* 44px */
+  --gap-card: 12px;
+  --chip-h: 1.375rem; /* 22px */
+
+  --label-transform: none;
+  --color-focus: var(--color-text);
+  --seg-track: transparent;
+  --seg-thumb: var(--color-text);
+
+  --shadow-card: none;
+  --shadow-glow: none;
+  --shadow-inset-glow: none;
+
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 140ms;
+  --duration-panel: 220ms;
+}
+
+:root[data-style="hybrid"]:not([data-theme="light"]) {
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset;
+  --shadow-panel: 0 10px 30px -8px rgba(0, 0, 0, 0.55);
+}
+
+:root[data-style="hybrid"][data-theme="light"] {
+  --shadow-card: 0 1px 2px rgba(22, 21, 15, 0.045);
+  --shadow-panel: 0 10px 30px -8px rgba(22, 21, 15, 0.16);
+}
+
+@media (pointer: coarse) {
+  :root[data-style="hybrid"] {
+    --radius-card: 12px;
+    --radius-control: 8px;
+    --radius-chip: 8px;
+    --control-h: 2.75rem; /* 44px */
+    --control-h-sm: 2.75rem; /* 44px */
+  }
+}

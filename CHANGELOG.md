@@ -6,6 +6,24 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-31
+
+### Added
+
+- `hybrid.css` / `hybrid.ts` (`@ralvarez-ts/tokens/hybrid.css`): the Soft Paper Console structural
+  layer (4/6/8/20px radius ladder, 36/30px controls growing to 44px on `pointer: coarse`, ink focus,
+  quiet shadows, calm motion) with a typed mirror.
+- `paper.css` / `paper.ts` (`@ralvarez-ts/tokens/paper.css`): the warm Ink & Paper palette layer for
+  the hybrid style, with a typed mirror and WCAG contrast tests.
+- Base control tokens (`--control-h`, `--control-h-sm`, `--card-header-h`, `--radius-sheet`,
+  `--ease-calm`, `--duration-micro`, `--duration-panel`) as the layer contract.
+
+### Fixed
+
+- Dark `--color-border-strong` raised from `#5c6065` (2.73:1 on the sharp card) to `#6a6f75`
+  (3.12:1 on the sharp elevated surface, 3.41:1 on card); non-text `>= 3:1` contrast test added to
+  `tokens.test.ts` and `sharp.test.ts`.
+
 ## [0.2.0] - 2026-12-26
 
 ### Added
