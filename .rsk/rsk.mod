@@ -4,6 +4,9 @@ pinned = ["rsk-guide", "repo-tooling-architect", "frontend-design", "commit-auth
 
 [skills]
   "@ralvarezdev/skills/ralvabacklog" = "*"
+  "@ralvarezdev/skills/ralvarez-design-system" = "*"
+  "@ralvarezdev/skills/ts-house-libs" = "*"
+  "@ralvarezdev/skills/ui-estate-surfaces" = "*"
   adhd-mode = "*"
   blast-radius-reviewer = "*"
   ci-cd-architect = "*"
