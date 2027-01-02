@@ -2,7 +2,7 @@
 
 # Pinned skills
 
-## rsk-guide v0.7.0
+## rsk-guide v0.8.1
 
 Operator summary for the `rsk` CLI: `.rsk/` manifests, sources/trust, tool permissions, bundles, global installs, and `rsk mcp`.
 
@@ -31,7 +31,7 @@ Operator summary for the `rsk` CLI: `.rsk/` manifests, sources/trust, tool permi
 
 Full guide: invoke the rsk-guide skill.
 
-## repo-tooling-architect v1.18.0
+## repo-tooling-architect v1.19.0
 
 Repo-root tooling: `.editorconfig`, `.gitignore`, agent ignore files, pins, task runner, pre-commit, env files, Renovate, scanners, `AGENTS.md`.
 
@@ -61,7 +61,7 @@ Full guide: invoke the repo-tooling-architect skill.
 
 - frontend-design: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
 
-## commit-author v1.13.0
+## commit-author v1.13.1
 
 Write Conventional Commits messages from a staged diff. Activates only when the user explicitly asks to commit or write the message.
 
@@ -88,7 +88,7 @@ Invoke the full skill when: the user wants a commit message or asks to commit, a
 
 Full guide: invoke the commit-author skill.
 
-## docs-architect v1.6.0
+## docs-architect v1.6.1
 
 Purpose: one `docs/` tree where the folder is the doc type, frontmatter is the state, and moving a file is a state change.
 
@@ -117,7 +117,7 @@ Purpose: one `docs/` tree where the folder is the doc type, frontmatter is the s
 Invoke the full skill when: setting up `docs/`, writing a plan/design/ADR/review, triaging a backlog, or reorganizing an existing docs folder.
 Full guide: invoke the docs-architect skill.
 
-## token-economy v1.2.0
+## token-economy v1.3.1
 
 Spend tokens where they buy accuracy. Cut what persists (context, cache, always-loaded instructions) before what is said.
 
@@ -150,7 +150,7 @@ Spend tokens where they buy accuracy. Cut what persists (context, cache, always-
 
 Full guide: invoke the token-economy skill.
 
-## adhd-mode v1.0.3
+## adhd-mode v1.0.4
 
 Reply shape for a reader with ADHD: act first, small steps, visible state.
 
@@ -174,7 +174,7 @@ Invoke the full skill when: the user says "adhd mode" or invokes /adhd-mode, or 
 
 Full guide: invoke the adhd-mode skill.
 
-## test-designer v1.9.0
+## test-designer v1.10.0
 
 Test suite design: logic tests separated from e2e tests, no time-based waiting, injectable clocks, readiness-gated e2e, redundancy pruning, flake triage.
 
@@ -200,7 +200,7 @@ Invoke the full skill when: designing or splitting a test suite, a test sleeps o
 
 Full guide: invoke the test-designer skill.
 
-## comment-hygiene v0.4.3
+## comment-hygiene v0.4.4
 
 Audit overlong comments and docstrings in Go, Python and TypeScript. Report first, edit after approval.
 
@@ -246,7 +246,7 @@ Manage per-item Markdown backlogs in git (`docs/backlog/`), local stdio MCP, and
 Invoke the full skill when: creating/triaging/checking `docs/backlog` items with `rbg`, configuring `rbg mcp`, or running `rbg push`.
 Full guide: invoke the ralvabacklog skill.
 
-## typescript-architect v1.1.0
+## typescript-architect v1.2.0
 
 TypeScript 7 language and toolchain rules. Framework rules live in the framework's skill (React components are react-architect).
 
